@@ -96,6 +96,7 @@ features/campaigns/public-campaigns
 features/campaigns/vanity-url
 features/campaigns/achievements
 features/campaigns/default-thumbnails
+features/campaigns/custom-domains
 features/campaigns/webhooks
 ```
 
