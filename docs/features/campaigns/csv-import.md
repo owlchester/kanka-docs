@@ -2,7 +2,7 @@
 
 The CSV import feature lets you bulk-create entries in your campaign by uploading a CSV file. Instead of manually creating each character, location, or item one by one, you can prepare your data in a spreadsheet and import it all at once.
 
-This feature requires a **Wyvern** or **Elemental** subscription.
+As of **Kanka 4.1**, this feature is available to all users regardless of their subscription.
 
 ## Preparing Your CSV File
 
@@ -108,7 +108,7 @@ The following entry types can be imported via CSV:
 * Maps
 * Timelines
 * Creatures
-* Custom entry types (if your campaign has them)
+* Custom categories (if your campaign has them)
 
 **Not supported** for CSV import: Calendars, Conversations, Attribute Templates, Dice Rolls, Bookmarks, and Whiteboards.
 

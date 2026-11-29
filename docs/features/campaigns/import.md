@@ -1,14 +1,16 @@
 # Import
 
-Campaign admins can import data into a campaign from `Settings > Import`. Kanka supports two kinds of imports on this page: CSV files for bulk creating entries, and full campaign `.zip` exports for duplicating worlds or restoring backups.
+Campaign admins can import data into a campaign from `Settings > Import`. Kanka supports three kinds of imports on this page: CSV files for bulk creating entries, a `.zip` file containing markdown files (from Obsidian or Notion), and full campaign `.zip` exports for duplicating worlds or restoring backups.
 
 All imports run in the background and may take a few minutes depending on file size. You and any other campaign admins will receive a notification when the import finishes. Import history older than 90 days is automatically deleted.
 
-## CSV import
+## CSV and Markdown import
 
-As of **Kanka 4.1**, CSV importing is free for all campaign admins and supports `.csv` files up to **50 MiB**. It lets you create many new entries at once in a single category, including custom categories.
+As of **Kanka 4.1**, CSV and Markdown importing is free for all campaign admins and supports `.csv` and `.zip` files up to **50 MiB**. It lets you create many new entries at once in a single category, including custom categories.
 
 Your CSV file must be saved with **UTF-8** encoding and must have at least one column that is filled in for every row. After you upload the file, Kanka validates it in the background and notifies you when it is ready. Open the import from the table to choose the target category, map your CSV columns to entry fields, preview the entries, and start the import. You can also assign tags to all imported entries, and when importing characters you can map extra columns as appearance or personality traits.
+
+Your Markdown files can be saved in multiple sub-folders, everything gets flattened upon import.
 
 ## Full campaign export (.zip)
 
